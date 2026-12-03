@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: cakelytix
+      POSTGRES_USER: cakelytix
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-development-only}
+    volumes: [cakelytix-data:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U cakelytix"], interval: 5s, timeout: 5s, retries: 10 }
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql://cakelytix:${POSTGRES_PASSWORD:-local-development-only}@db:5432/cakelytix
+      PII_ENCRYPTION_KEY: ${PII_ENCRYPTION_KEY:-cakelytix-local-pii-key-change-in-production}
+      JWT_KEY_DIR: /app/runtime/keys
+      CLIENT_ORIGIN: http://localhost:8080
+      DEMO_MODE: "true"
+      DEMO_ACCOUNT_PASSWORD: ${DEMO_ACCOUNT_PASSWORD:-CakelytixDemo2026!}
+      EMAIL_PROVIDER: demo
+      SMS_PROVIDER: demo
+    depends_on: { db: { condition: service_healthy } }
+    volumes: [cakelytix-keys:/app/runtime/keys]
+    command: sh -c "node src/migrate.js && node src/seed-demo.js && node src/server.js"
+  web:
+    build: .
+    ports: ["8080:80"]
+    depends_on: [api]
+volumes: { cakelytix-data: {}, cakelytix-keys: {} }
