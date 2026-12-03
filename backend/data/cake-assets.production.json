@@ -1,0 +1,1025 @@
+{
+  "version": "1.0.0",
+  "description": "Production catalogue of curated customer-ready 3D assets for Cakelytix",
+  "totalAssets": 41,
+  "cakeTemplates": 11,
+  "decorations": 30,
+  "assets": [
+    {
+      "id": "cake-fish-koi-pond",
+      "name": "Koi Pond Sculpted Celebration Cake",
+      "type": "cake",
+      "category": "fish",
+      "keywords": [
+        "fish",
+        "koi",
+        "ocean",
+        "water",
+        "pond",
+        "celebration"
+      ],
+      "colors": [],
+      "modelPath": "/models/cakes/fish/scene.gltf",
+      "thumbnailPath": "/models/cakes/fish/thumbnail.webp",
+      "price": 2200,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "Sketchfab / Public 3D Assets",
+        "source": "https://sketchfab.com"
+      }
+    },
+    {
+      "id": "cake-football-sports-ball",
+      "name": "Sports Football Sculpted Cake",
+      "type": "cake",
+      "category": "football",
+      "keywords": [
+        "football",
+        "soccer",
+        "sports",
+        "ball",
+        "birthday"
+      ],
+      "colors": [],
+      "modelPath": "/models/cakes/football/sports-football-cake-01/model.glb",
+      "thumbnailPath": null,
+      "price": 2100,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Public 3D Assets",
+        "source": "Public domain"
+      }
+    },
+    {
+      "id": "cake-car-stylized-racer",
+      "name": "Stylized Racer Celebration Cake",
+      "type": "cake",
+      "category": "car",
+      "keywords": [
+        "car",
+        "racing",
+        "vehicle",
+        "racer",
+        "birthday"
+      ],
+      "colors": [],
+      "modelPath": "/models/cakes/car/stylized-car-cake-01/model.glb",
+      "thumbnailPath": null,
+      "price": 2600,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Public 3D Assets",
+        "source": "Public domain"
+      }
+    },
+    {
+      "id": "cake-car-retrowave-cruiser",
+      "name": "Retrowave Low-Poly Cruiser Cake",
+      "type": "cake",
+      "category": "car",
+      "keywords": [
+        "car",
+        "retrowave",
+        "lowpoly",
+        "neon",
+        "cruiser"
+      ],
+      "colors": [],
+      "modelPath": "/models/cakes/car/retrowave-lowpoly-car-cake-01/model.glb",
+      "thumbnailPath": null,
+      "price": 2400,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Public 3D Assets",
+        "source": "Public domain"
+      }
+    },
+    {
+      "id": "cake-fish-little-pond",
+      "name": "Little Pond Mini Sculpted Cake",
+      "type": "cake",
+      "category": "fish",
+      "keywords": [
+        "fish",
+        "pond",
+        "water",
+        "nature",
+        "aquatic"
+      ],
+      "colors": [],
+      "modelPath": "/models/cakes/fish/little-pond-fish-cake-01/model.glb",
+      "thumbnailPath": null,
+      "price": 2200,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Public 3D Assets",
+        "source": "Public domain"
+      }
+    },
+    {
+      "id": "cake-candy-covered",
+      "name": "Candy-Covered Celebration Cake",
+      "type": "cake",
+      "category": "candy-covered",
+      "keywords": [
+        "candy",
+        "sweets",
+        "colourful",
+        "sprinkles",
+        "celebration",
+        "birthday",
+        "party"
+      ],
+      "colors": ["#f472b6", "#38bdf8", "#facc15"],
+      "modelPath": "/models/cakes/candy-covered/model.glb",
+      "thumbnailPath": "/models/cakes/candy-covered/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 2600,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "Rixael (https://sketchfab.com/rixael)",
+        "source": "https://sketchfab.com/3d-models/candy-covered-cake-draft-170683a4e5c54b0e9e202064fb53f52a"
+      }
+    },
+    {
+      "id": "cake-cream-headphones",
+      "name": "Stylized Cream & Music Cake",
+      "type": "cake",
+      "category": "cream-cake",
+      "keywords": [
+        "music",
+        "headphones",
+        "cream",
+        "stylized",
+        "modern",
+        "teen",
+        "birthday"
+      ],
+      "colors": ["#fdf2f8", "#ec4899", "#3b82f6"],
+      "modelPath": "/models/cakes/cream-cake/model.glb",
+      "thumbnailPath": "/models/cakes/cream-cake/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 2500,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "borsh_and (https://sketchfab.com/borsh_and)",
+        "source": "https://sketchfab.com/3d-models/stylized-cream-cake-and-headphones-cbaee72fda9046c08593c907ee7fc186"
+      }
+    },
+    {
+      "id": "cake-chocolate-strawberry",
+      "name": "Chocolate Strawberry Drip Cake",
+      "type": "cake",
+      "category": "chocolate-strawberry",
+      "keywords": [
+        "chocolate",
+        "strawberry",
+        "drip",
+        "berries",
+        "ganache",
+        "rich",
+        "celebration"
+      ],
+      "colors": ["#4a2c2a", "#ef4444", "#ffffff"],
+      "modelPath": "/models/cakes/chocolate-strawberry/model.glb",
+      "thumbnailPath": "/models/cakes/chocolate-strawberry/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 2800,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "A Random Piece of Toast (https://sketchfab.com/I_think_im_a_toaster_now_0o0)",
+        "source": "https://sketchfab.com/3d-models/chocolate-cake-with-chocolate-covered-strawberry-5f6daa4f91ed4ec082fb431aa93b286e"
+      }
+    },
+    {
+      "id": "cake-marzipan-holiday",
+      "name": "Marzipan Holiday Celebration Cake",
+      "type": "cake",
+      "category": "marzipan-holiday",
+      "keywords": [
+        "holiday",
+        "marzipan",
+        "christmas",
+        "festive",
+        "almond",
+        "winter",
+        "celebration"
+      ],
+      "colors": ["#fef3c7", "#15803d", "#b91c1c"],
+      "modelPath": "/models/cakes/marzipan-holiday/model.glb",
+      "thumbnailPath": "/models/cakes/marzipan-holiday/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 2700,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "Sketchfab Standard",
+        "author": "Austin Beaulier (https://sketchfab.com/Austin.Beaulier)",
+        "source": "https://sketchfab.com/3d-models/marzipan-holiday-cake-928351e5e132468ea2a6d2ba058d4659"
+      }
+    },
+    {
+      "id": "cake-animal-celebration",
+      "name": "Sculpted Animal Celebration Cake",
+      "type": "cake",
+      "category": "animal",
+      "keywords": [
+        "animal",
+        "safari",
+        "figurines",
+        "jungle",
+        "sculpted",
+        "kids",
+        "birthday"
+      ],
+      "colors": ["#fed7aa", "#f59e0b", "#10b981"],
+      "modelPath": "/models/cakes/animal/model.glb",
+      "thumbnailPath": "/models/cakes/animal/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 3100,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "irkinerk (https://sketchfab.com/irkinerk)",
+        "source": "https://sketchfab.com/3d-models/animal-cake-306b69242e4440ab91a0f0618e624dd9"
+      }
+    },
+    {
+      "id": "cake-wedding-classic",
+      "name": "Classic Floral Tiered Wedding Cake",
+      "type": "cake",
+      "category": "wedding",
+      "keywords": [
+        "wedding",
+        "tiered",
+        "floral",
+        "roses",
+        "white",
+        "elegant",
+        "anniversary"
+      ],
+      "colors": ["#ffffff", "#fdf2f8", "#cbd5e1"],
+      "modelPath": "/models/cakes/wedding/model.glb",
+      "thumbnailPath": "/models/cakes/wedding/thumbnail.webp",
+      "price": null,
+      "provisionalPrice": 4500,
+      "pricingStatus": "pending_bakery_review",
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 4.0",
+        "author": "Mekokishvili (https://sketchfab.com/Mekokishvili)",
+        "source": "https://sketchfab.com/3d-models/wedding-cake-69be5c0c0d404113a227d9ba19d78447"
+      }
+    },
+    {
+      "id": "decoration-toppers-royal-crown-01",
+      "name": "Royal Crown Topper",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "crown",
+        "royal",
+        "gold",
+        "tiara",
+        "king",
+        "queen",
+        "birthday"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/royal-crown-01/model.glb",
+      "thumbnailPath": null,
+      "price": 500,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Poly by Google",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-royal-crown-02",
+      "name": "Jeweled Crown Topper",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "crown",
+        "jeweled",
+        "royal",
+        "coronation",
+        "princess",
+        "anniversary"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/royal-crown-02/model.glb",
+      "thumbnailPath": null,
+      "price": 650,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Poly by Google",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-flowers-garden-daisy-01",
+      "name": "Garden Daisy Blossom",
+      "type": "decoration",
+      "category": "flowers",
+      "keywords": [
+        "flower",
+        "daisy",
+        "blossom",
+        "garden",
+        "floral",
+        "spring"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/flowers/garden-daisy-01/model.glb",
+      "thumbnailPath": null,
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Hannah Boyd",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-flowers-roses-bouquet-01",
+      "name": "Romantic Roses Bouquet",
+      "type": "decoration",
+      "category": "flowers",
+      "keywords": [
+        "roses",
+        "flower",
+        "bouquet",
+        "wedding",
+        "romance",
+        "red-roses"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/flowers/roses-bouquet-01/model.glb",
+      "thumbnailPath": null,
+      "price": 450,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Christopher F",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-hearts-celebration-heart-01",
+      "name": "Celebration Heart Accent",
+      "type": "decoration",
+      "category": "hearts",
+      "keywords": [
+        "heart",
+        "love",
+        "valentine",
+        "wedding",
+        "romance"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/hearts/celebration-heart-01/model.glb",
+      "thumbnailPath": null,
+      "price": 220,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Poly by Google",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-stars-golden-star-01",
+      "name": "Golden Celebration Star",
+      "type": "decoration",
+      "category": "stars",
+      "keywords": [
+        "star",
+        "golden",
+        "magic",
+        "sparkle",
+        "celebration"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/stars/golden-star-01/model.glb",
+      "thumbnailPath": null,
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "jeremy",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-balloons-hot-air-balloon-01",
+      "name": "Pastel Hot Air Balloon",
+      "type": "decoration",
+      "category": "balloons",
+      "keywords": [
+        "balloon",
+        "hot-air",
+        "sky",
+        "flight",
+        "adventure",
+        "pastel"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/balloons/hot-air-balloon-01/model.glb",
+      "thumbnailPath": null,
+      "price": 420,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "jeremy",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-trains-locomotive-train-01",
+      "name": "Locomotive Train Topper",
+      "type": "decoration",
+      "category": "trains",
+      "keywords": [
+        "train",
+        "locomotive",
+        "railway",
+        "steam",
+        "kids-birthday"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/trains/locomotive-train-01/model.glb",
+      "thumbnailPath": null,
+      "price": 450,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC-BY 3.0",
+        "author": "Poly by Google",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-cake-birthday-01",
+      "name": "Mini Birthday Cake Topper",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "cake",
+        "birthday",
+        "mini",
+        "candle",
+        "sweet"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/cake-birthday-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/cake-birthday-01/preview.png",
+      "price": 350,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-cupcake-01",
+      "name": "Frosted Swirl Cupcake",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "cupcake",
+        "frosting",
+        "swirl",
+        "bakery",
+        "pastry"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/cupcake-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/cupcake-01/preview.png",
+      "price": 220,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-donut-sprinkles-01",
+      "name": "Glazed Sprinkles Donut",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "donut",
+        "sprinkles",
+        "glazed",
+        "sweet",
+        "pastry"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/donut-sprinkles-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/donut-sprinkles-01/preview.png",
+      "price": 220,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-cookie-chocolate-01",
+      "name": "Chocolate Chip Cookie",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "cookie",
+        "chocolate",
+        "baked",
+        "biscuit",
+        "crisp"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/cookie-chocolate-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/cookie-chocolate-01/preview.png",
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-strawberry-01",
+      "name": "Fresh Sweet Strawberry",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "strawberry",
+        "berry",
+        "fruit",
+        "red",
+        "fresh"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/strawberry-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/strawberry-01/preview.png",
+      "price": 160,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-ice-cream-cone-01",
+      "name": "Waffle Ice Cream Cone",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "ice-cream",
+        "cone",
+        "waffle",
+        "summer",
+        "scoop"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/ice-cream-cone-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/ice-cream-cone-01/preview.png",
+      "price": 260,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-croissant-01",
+      "name": "Golden Flaky Croissant",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "croissant",
+        "pastry",
+        "butter",
+        "french",
+        "bakery"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/croissant-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/croissant-01/preview.png",
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-food-pancakes-01",
+      "name": "Syrup Butter Pancakes",
+      "type": "decoration",
+      "category": "food",
+      "keywords": [
+        "pancakes",
+        "syrup",
+        "breakfast",
+        "butter",
+        "stack"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/food/pancakes-01/model.glb",
+      "thumbnailPath": "/models/decorations/food/pancakes-01/preview.png",
+      "price": 260,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-nature-flower-red-01",
+      "name": "Petal Red Flower",
+      "type": "decoration",
+      "category": "flowers",
+      "keywords": [
+        "flower",
+        "red",
+        "botanical",
+        "spring",
+        "garden"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/flowers/flower-red-01/model.glb",
+      "thumbnailPath": null,
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-nature-flower-yellow-01",
+      "name": "Petal Yellow Flower",
+      "type": "decoration",
+      "category": "flowers",
+      "keywords": [
+        "flower",
+        "yellow",
+        "sunshine",
+        "botanical",
+        "garden"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/flowers/flower-yellow-01/model.glb",
+      "thumbnailPath": null,
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-nature-mushroom-cluster-01",
+      "name": "Fairytale Mushroom Cluster",
+      "type": "decoration",
+      "category": "nature",
+      "keywords": [
+        "mushroom",
+        "toadstool",
+        "woodland",
+        "fairytale",
+        "forest"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/nature/mushroom-cluster-01/model.glb",
+      "thumbnailPath": null,
+      "price": 220,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-nature-tree-pine-01",
+      "name": "Woodland Pine Tree",
+      "type": "decoration",
+      "category": "nature",
+      "keywords": [
+        "tree",
+        "pine",
+        "evergreen",
+        "woodland",
+        "winter"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/nature/tree-pine-01/model.glb",
+      "thumbnailPath": null,
+      "price": 260,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-vehicles-sports-car-01",
+      "name": "Miniature Sports Racer",
+      "type": "decoration",
+      "category": "vehicles",
+      "keywords": [
+        "car",
+        "sports-car",
+        "racer",
+        "vehicle",
+        "speed"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/vehicles/sports-car-01/model.glb",
+      "thumbnailPath": "/models/decorations/vehicles/sports-car-01/preview.png",
+      "price": 500,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-vehicles-delivery-van-01",
+      "name": "Bakery Delivery Van",
+      "type": "decoration",
+      "category": "vehicles",
+      "keywords": [
+        "van",
+        "delivery",
+        "bakery",
+        "truck",
+        "transport"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/vehicles/delivery-van-01/model.glb",
+      "thumbnailPath": "/models/decorations/vehicles/delivery-van-01/preview.png",
+      "price": 500,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-vehicles-taxi-cab-01",
+      "name": "City Taxi Cab",
+      "type": "decoration",
+      "category": "vehicles",
+      "keywords": [
+        "taxi",
+        "cab",
+        "city",
+        "vehicle",
+        "yellow-cab"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/vehicles/taxi-cab-01/model.glb",
+      "thumbnailPath": "/models/decorations/vehicles/taxi-cab-01/preview.png",
+      "price": 500,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-castle-tower-01",
+      "name": "Fairytale Castle Tower",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "castle",
+        "tower",
+        "fairytale",
+        "royal",
+        "kingdom"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/castle-tower-01/model.glb",
+      "thumbnailPath": "/models/decorations/toppers/castle-tower-01/preview.png",
+      "price": 650,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-royal-banner-01",
+      "name": "Royal Pennant Banner",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "flag",
+        "banner",
+        "pennant",
+        "castle",
+        "celebration"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/royal-banner-01/model.glb",
+      "thumbnailPath": "/models/decorations/toppers/royal-banner-01/preview.png",
+      "price": 350,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-coin-gold-01",
+      "name": "Milestone Gold Coin",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "coin",
+        "gold",
+        "reward",
+        "star",
+        "treasure"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/coin-gold-01/model.glb",
+      "thumbnailPath": "/models/decorations/toppers/coin-gold-01/preview.png",
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-hearts-heart-pickup-01",
+      "name": "Floating Low-Poly Heart",
+      "type": "decoration",
+      "category": "hearts",
+      "keywords": [
+        "heart",
+        "love",
+        "romance",
+        "pixel",
+        "valentine"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/hearts/heart-pickup-01/model.glb",
+      "thumbnailPath": "/models/decorations/hearts/heart-pickup-01/preview.png",
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-stars-star-pickup-01",
+      "name": "Celebration Level Star",
+      "type": "decoration",
+      "category": "stars",
+      "keywords": [
+        "star",
+        "celebration",
+        "shining",
+        "winner",
+        "achievement"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/stars/star-pickup-01/model.glb",
+      "thumbnailPath": "/models/decorations/stars/star-pickup-01/preview.png",
+      "price": 180,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-flag-checkpoint-01",
+      "name": "Finish Line Flag",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "flag",
+        "finish",
+        "race",
+        "celebration",
+        "milestone"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/flag-checkpoint-01/model.glb",
+      "thumbnailPath": "/models/decorations/toppers/flag-checkpoint-01/preview.png",
+      "price": 300,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    },
+    {
+      "id": "decoration-toppers-key-magic-gold-01",
+      "name": "Milestone 21st Key",
+      "type": "decoration",
+      "category": "toppers",
+      "keywords": [
+        "key",
+        "gold",
+        "milestone",
+        "21st",
+        "magic",
+        "birthday"
+      ],
+      "colors": [],
+      "modelPath": "/models/decorations/toppers/key-magic-gold-01/model.glb",
+      "thumbnailPath": "/models/decorations/toppers/key-magic-gold-01/preview.png",
+      "price": 350,
+      "enabled": true,
+      "conversionRequired": false,
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "author": "Kenney",
+        "source": "Kenney.nl / Google Poly / Public 3D Assets"
+      }
+    }
+  ]
+}

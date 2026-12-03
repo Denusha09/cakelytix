@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+backend/.env
+backend/node_modules
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Runtime generated customer previews
+backend/public/generated-previews/*
+!backend/public/generated-previews/.gitkeep
+
+# Runtime generated product and gallery images
+backend/public/catalog-cakes/*
+!backend/public/catalog-cakes/.gitkeep
+backend/public/gallery/*
+!backend/public/gallery/.gitkeep
+
+# Temporary Puppeteer test scripts and browser audit outputs
+scratch/
+
+# Local raw uncurated 3D model archive (~360MB)
+models/

@@ -1,0 +1,10 @@
+import { useEffect,useState } from 'react';
+import { Bar,Doughnut,Line } from 'react-chartjs-2';
+import { Chart as ChartJS,CategoryScale,LinearScale,BarElement,LineElement,PointElement,ArcElement,Tooltip,Legend } from 'chart.js';
+import AppShell from '../components/layout/AppShell';
+import { ErrorBanner,LoadingState,Panel,StatCard } from '../components/ui/SystemUi';
+import { api } from '../lib/api';
+ChartJS.register(CategoryScale,LinearScale,BarElement,LineElement,PointElement,ArcElement,Tooltip,Legend);
+type Point={label:string;value:number}; type Analytics={sales:Point[];statuses:Point[];popular:Point[];customers:number};
+const colors=['#c8553d','#e69a75','#efbd70','#6a8d73','#6d78a8','#a77aa3'];
+export default function AnalyticsPage(){const[data,setData]=useState<Analytics|null>(null);const[error,setError]=useState('');useEffect(()=>{api<Analytics>('/admin/analytics').then(setData).catch(e=>setError(e.message))},[]);if(!data&&!error)return <AppShell title="Business analytics"><LoadingState/></AppShell>;return <AppShell title="Business analytics" subtitle="Sales, order status, customer, and cake preference insights.">{error&&<ErrorBanner message={error}/>} {data&&<><div className="system-grid system-grid-3"><StatCard label="Customers" value={data.customers} icon={<span>●</span>}/><StatCard label="30-day sales days" value={data.sales.length} icon={<span>●</span>}/><StatCard label="Popular occasions" value={data.popular.length} icon={<span>●</span>}/></div><div className="analytics-grid"><Panel title="Sales trend" description="Order value during the last 30 days"><Line data={{labels:data.sales.map(x=>x.label),datasets:[{label:'LKR sales',data:data.sales.map(x=>x.value),borderColor:colors[0],backgroundColor:'#c8553d22',tension:.3}]}}/></Panel><Panel title="Order status"><Doughnut data={{labels:data.statuses.map(x=>x.label),datasets:[{data:data.statuses.map(x=>x.value),backgroundColor:colors}]}}/></Panel><Panel title="Popular cake occasions"><Bar data={{labels:data.popular.map(x=>x.label),datasets:[{label:'Orders',data:data.popular.map(x=>x.value),backgroundColor:colors[1]}]}}/></Panel></div></>}</AppShell>}

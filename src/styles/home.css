@@ -1,0 +1,70 @@
+/* Focused public navigation refinements. */
+.navbar {
+  height: 72px;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid rgba(31, 24, 21, 0.08);
+  box-shadow: 0 1px 12px rgba(31, 24, 21, 0.04);
+}
+
+.navbar .logo {
+  font-size: 23px;
+  letter-spacing: -0.03em;
+}
+
+.navbar .logo-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+}
+
+.navbar .nav-links {
+  gap: 34px;
+}
+
+.navbar .nav-link {
+  position: relative;
+  color: #5f514a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--primary-hover);
+}
+
+.navbar .nav-account {
+  color: #3f332e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.navbar .nav-account:hover {
+  color: var(--primary-hover);
+}
+
+.navbar .nav-actions {
+  gap: 20px;
+}
+
+.navbar .nav-cta {
+  min-height: 42px;
+  padding: 0 19px;
+}
+
+.navbar .nav-mobile-menu {
+  top: 72px;
+  background: #fff;
+}
+
+@media (max-width: 860px) {
+  .navbar .nav-links-desktop,
+  .navbar .nav-signin,
+  .navbar .nav-cta {
+    display: none;
+  }
+
+  .navbar .nav-toggle {
+    display: flex;
+  }
+}

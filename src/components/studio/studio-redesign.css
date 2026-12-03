@@ -1,0 +1,1473 @@
+/* src/components/studio/studio-redesign.css */
+/* Cakelytix 4-Stage Studio Design System */
+
+:root {
+  --studio-bg: #fbf9f5;
+  --studio-card-bg: #ffffff;
+  --studio-panel-bg: #ffffff;
+  --studio-border: #ede7de;
+  --studio-border-hover: #dacfc0;
+  --studio-text-main: #2b1810;
+  --studio-text-muted: #736257;
+  --studio-text-light: #9c8e84;
+  --studio-primary: #c8553d;
+  --studio-primary-hover: #b4462f;
+  --studio-primary-light: #fbf0ec;
+  --studio-primary-border: #f2c7bc;
+  --studio-success: #15803d;
+  --studio-success-bg: #edf7ee;
+  --studio-warning: #b45309;
+  --studio-warning-bg: #fef3c7;
+  --studio-font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --studio-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --studio-radius-sm: 8px;
+  --studio-radius-md: 12px;
+  --studio-radius-lg: 16px;
+  --studio-radius-pill: 9999px;
+  --studio-shadow-sm: 0 1px 3px rgba(43, 24, 16, 0.05);
+  --studio-shadow-md: 0 4px 14px rgba(43, 24, 16, 0.07);
+  --studio-shadow-lg: 0 10px 28px rgba(43, 24, 16, 0.09);
+}
+
+/* Fullscreen Studio Shell */
+.studio-redesign-shell {
+  min-height: 100vh;
+  background-color: var(--studio-bg);
+  color: var(--studio-text-main);
+  font-family: var(--studio-font-sans);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* 1. Header */
+.studio-header-bar {
+  height: 68px;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--studio-border);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.studio-logo-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.studio-logo-mark {
+  color: var(--studio-primary);
+  display: flex;
+  align-items: center;
+}
+
+.studio-logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.studio-brand-title {
+  font-family: var(--studio-font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--studio-primary);
+  line-height: 1.1;
+  letter-spacing: -0.3px;
+}
+
+.studio-brand-tag {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #c97a68;
+  text-transform: uppercase;
+}
+
+.studio-header-center {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.studio-name-input-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-pill);
+  padding: 6px 14px;
+  transition: border-color 0.2s;
+}
+
+.studio-name-input-pill:focus-within {
+  border-color: var(--studio-primary);
+  box-shadow: 0 0 0 3px rgba(200, 85, 61, 0.12);
+}
+
+.studio-name-input {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--studio-text-main);
+  outline: none;
+  width: 170px;
+}
+
+.studio-save-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--studio-radius-pill);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.studio-save-badge.saved {
+  background: #ebf7ee;
+  color: #166534;
+}
+
+.studio-save-badge.saving {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.studio-save-badge.unsaved {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.studio-save-badge.failed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.studio-save-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.studio-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.studio-icon-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--studio-text-muted);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: var(--studio-radius-sm);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.studio-icon-btn:hover:not(:disabled) {
+  background: #f5f2ea;
+  color: var(--studio-text-main);
+}
+
+.studio-icon-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.studio-btn-save-draft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--studio-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--studio-radius-md);
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.05s;
+  box-shadow: 0 2px 8px rgba(200, 85, 61, 0.25);
+}
+
+.studio-btn-save-draft:hover:not(:disabled) {
+  background-color: var(--studio-primary-hover);
+}
+
+.studio-btn-save-draft:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 2. Four-Stage Progress Stepper */
+.studio-progress-nav {
+  height: 64px;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--studio-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.studio-stepper-track {
+  display: flex;
+  align-items: center;
+  max-width: 860px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.studio-step-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  padding: 6px 12px;
+  border-radius: var(--studio-radius-pill);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--studio-text-light);
+  white-space: nowrap;
+}
+
+.studio-step-item:hover:not(:disabled) {
+  color: var(--studio-text-main);
+}
+
+.studio-step-item:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.studio-step-bubble {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  background: #f1ede6;
+  color: var(--studio-text-muted);
+  transition: all 0.2s;
+}
+
+.studio-step-item.active {
+  color: var(--studio-text-main);
+  font-weight: 600;
+}
+
+.studio-step-item.active .studio-step-bubble {
+  background: var(--studio-primary);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(200, 85, 61, 0.35);
+}
+
+.studio-step-item.completed {
+  color: var(--studio-text-muted);
+}
+
+.studio-step-item.completed .studio-step-bubble {
+  background: #ede8df;
+  color: #4b3e36;
+}
+
+.studio-step-divider {
+  flex: 1;
+  height: 1px;
+  background: var(--studio-border);
+  margin: 0 12px;
+  min-width: 24px;
+  max-width: 60px;
+}
+
+/* 3. Main Workspace Layout */
+.studio-main-workspace {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 480px;
+  gap: 24px;
+  padding: 24px 32px 100px;
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 3D Canvas Container */
+.studio-canvas-card {
+  position: relative;
+  background: #f4efe6;
+  border-radius: var(--studio-radius-lg);
+  border: 1px solid var(--studio-border);
+  overflow: hidden;
+  box-shadow: var(--studio-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  min-height: 640px;
+  max-height: 760px;
+}
+
+.studio-canvas-card.fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  max-height: none;
+  border-radius: 0;
+}
+
+.studio-canvas-three-wrap {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  cursor: grab;
+}
+
+.studio-canvas-three-wrap:active {
+  cursor: grabbing;
+}
+
+/* Canvas HUD Overlays */
+.studio-hud-top-left {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.studio-hud-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(220, 210, 195, 0.8);
+  border-radius: var(--studio-radius-pill);
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--studio-text-main);
+  box-shadow: var(--studio-shadow-sm);
+}
+
+.studio-hud-top-right {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.studio-hud-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(220, 210, 195, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--studio-text-main);
+  cursor: pointer;
+  box-shadow: var(--studio-shadow-sm);
+  transition: all 0.15s;
+}
+
+.studio-hud-icon-btn:hover {
+  background: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Floating "Your cake so far" card (Stage 2) */
+.studio-hud-cake-so-far {
+  position: absolute;
+  bottom: 56px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(220, 210, 195, 0.8);
+  border-radius: var(--studio-radius-md);
+  padding: 12px 16px;
+  font-size: 12.5px;
+  box-shadow: var(--studio-shadow-md);
+  z-index: 10;
+  max-width: 260px;
+}
+
+.studio-hud-cake-so-far h6 {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--studio-text-muted);
+  margin: 0 0 8px;
+}
+
+.studio-hud-tier-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: var(--studio-text-main);
+}
+
+.studio-hud-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+/* Bottom Canvas Hints */
+.studio-hud-bottom-center {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(220, 210, 195, 0.8);
+  border-radius: var(--studio-radius-pill);
+  padding: 6px 16px;
+  font-size: 11.5px;
+  color: var(--studio-text-muted);
+  box-shadow: var(--studio-shadow-sm);
+  white-space: nowrap;
+}
+
+.studio-hint-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.studio-hint-divider {
+  width: 1px;
+  height: 12px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* Stage 4 Canvas Overlays */
+.studio-stage4-view-toggle {
+  display: flex;
+  background: rgba(235, 228, 218, 0.85);
+  padding: 3px;
+  border-radius: var(--studio-radius-pill);
+}
+
+.studio-stage4-tab {
+  border: none;
+  background: transparent;
+  padding: 6px 14px;
+  border-radius: var(--studio-radius-pill);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--studio-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s;
+}
+
+.studio-stage4-tab.active {
+  background: var(--studio-primary);
+  color: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.studio-stage4-disclaimer {
+  position: absolute;
+  bottom: 14px;
+  left: 16px;
+  font-size: 11px;
+  color: var(--studio-text-muted);
+  background: rgba(255, 255, 255, 0.88);
+  padding: 4px 10px;
+  border-radius: var(--studio-radius-sm);
+  backdrop-filter: blur(4px);
+  z-index: 10;
+}
+
+/* Right Contextual Controls Panel */
+.studio-controls-card {
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-lg);
+  padding: 28px 24px;
+  box-shadow: var(--studio-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow-y: auto;
+  max-height: 760px;
+}
+
+.studio-step-heading {
+  margin: 0;
+}
+
+.studio-step-title {
+  font-family: var(--studio-font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--studio-text-main);
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+
+.studio-step-subtitle {
+  font-size: 13.5px;
+  color: var(--studio-text-muted);
+  margin: 0;
+}
+
+.studio-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--studio-text-main);
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Stage 1: Shape Cards Grid */
+.studio-shape-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.studio-shape-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.studio-shape-card:hover {
+  border-color: var(--studio-border-hover);
+  box-shadow: var(--studio-shadow-sm);
+  transform: translateY(-1px);
+}
+
+.studio-shape-card.selected {
+  border: 1.5px solid var(--studio-primary);
+  background: #fffafa;
+}
+
+.studio-shape-check-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--studio-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.studio-shape-preview-box {
+  width: 58px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.studio-shape-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--studio-text-main);
+}
+
+.studio-shape-price {
+  font-size: 11px;
+  color: var(--studio-text-muted);
+  margin-top: 2px;
+}
+
+.studio-shape-price.pending {
+  color: var(--studio-warning);
+  font-weight: 500;
+}
+
+/* Stage 1: Tier Rows */
+.studio-tier-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.studio-tier-row-card {
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: border-color 0.15s;
+  flex-wrap: wrap;
+}
+
+.studio-tier-row-card.active-tier {
+  border-color: var(--studio-primary-border);
+}
+
+.studio-tier-reorder {
+  color: #c4b9b0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.studio-mini-icon-btn {
+  width: 22px;
+  height: 18px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #9f9185;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.studio-mini-icon-btn:hover:not(:disabled) {
+  border-color: var(--studio-border);
+  background: #faf7f2;
+  color: var(--studio-primary);
+}
+
+.studio-mini-icon-btn:disabled {
+  opacity: 0.28;
+  cursor: not-allowed;
+}
+
+.studio-tier-mini-preview {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #f6f2ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.studio-tier-info-cell {
+  display: flex;
+  flex-direction: column;
+  min-width: 65px;
+}
+
+.studio-tier-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--studio-text-main);
+}
+
+.studio-tier-shape-name {
+  font-size: 11.5px;
+  color: var(--studio-text-muted);
+}
+
+.studio-tier-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.studio-tier-field span {
+  font-size: 10px;
+  color: var(--studio-text-light);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.studio-tier-select {
+  border: 1px solid var(--studio-border);
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 12.5px;
+  background: #ffffff;
+  color: var(--studio-text-main);
+  outline: none;
+  cursor: pointer;
+}
+
+.studio-swatch-picker-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.studio-tier-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.studio-btn-add-tier {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px dashed var(--studio-primary);
+  border-radius: var(--studio-radius-md);
+  padding: 10px;
+  color: var(--studio-primary);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.studio-btn-add-tier:hover:not(:disabled) {
+  background: var(--studio-primary-light);
+}
+
+.studio-btn-add-tier:disabled {
+  border-color: var(--studio-border);
+  color: var(--studio-text-light);
+  cursor: not-allowed;
+}
+
+.studio-stability-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.studio-stability-ok {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--studio-success);
+  font-weight: 600;
+}
+
+.studio-stability-warn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--studio-warning);
+  font-weight: 600;
+}
+
+/* Stage 2: Tier Recipe Tabs */
+.studio-recipe-tier-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--studio-border);
+  padding-bottom: 12px;
+}
+
+.studio-recipe-tab-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: var(--studio-radius-md);
+  border: 1px solid var(--studio-border);
+  background: #fbf9f4;
+  color: var(--studio-text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.studio-recipe-tab-btn.active {
+  background: var(--studio-primary);
+  border-color: var(--studio-primary);
+  color: #ffffff;
+  box-shadow: var(--studio-shadow-sm);
+}
+
+/* Sponge Flavours Cards */
+.studio-sponge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.studio-sponge-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  font: inherit;
+}
+
+.studio-sponge-card:hover {
+  border-color: var(--studio-border-hover);
+}
+
+.studio-sponge-card.selected {
+  border: 1.5px solid var(--studio-primary);
+  background: #fffafa;
+}
+
+.studio-sponge-thumb {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #f5f0e8;
+}
+
+.studio-sponge-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--studio-text-main);
+}
+
+.studio-option-price,
+.studio-chip-btn small,
+.studio-segment-btn small {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--studio-text-light);
+  white-space: nowrap;
+}
+
+/* Filling Chips */
+.studio-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.studio-chip-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--studio-radius-pill);
+  border: 1px solid var(--studio-border);
+  background: #ffffff;
+  color: var(--studio-text-main);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.studio-chip-btn small {
+  margin-left: 2px;
+}
+
+.studio-chip-btn:hover {
+  border-color: var(--studio-border-hover);
+}
+
+.studio-chip-btn.selected {
+  border-color: var(--studio-primary);
+  background: #fff8f6;
+  color: var(--studio-primary);
+  font-weight: 600;
+}
+
+/* Frosting Segmented Control */
+.studio-segmented-control {
+  display: flex;
+  background: #f4eee5;
+  padding: 4px;
+  border-radius: var(--studio-radius-pill);
+  gap: 4px;
+}
+
+.studio-segment-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: var(--studio-radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--studio-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.15s;
+  flex-direction: column;
+}
+
+.studio-segment-btn.selected {
+  background: #ffffff;
+  color: var(--studio-text-main);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Checkbox Cards (Toppings & Dietary) */
+.studio-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.studio-checkbox-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-sm);
+  padding: 8px 10px;
+  font-size: 12.5px;
+  cursor: pointer;
+  color: var(--studio-text-main);
+}
+
+.studio-checkbox-card input[type="checkbox"] {
+  accent-color: var(--studio-primary);
+  width: 15px;
+  height: 15px;
+}
+
+.studio-empty-note {
+  border: 1px dashed #dccfc2;
+  border-radius: var(--studio-radius-md);
+  background: #fdfaf6;
+  color: var(--studio-text-muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+  padding: 12px 14px;
+}
+
+/* Stage 3: Decorate & Add Text */
+.studio-stage3-banner {
+  background: #fff8eb;
+  border: 1px solid #fed7aa;
+  border-radius: var(--studio-radius-md);
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #9a3412;
+  cursor: pointer;
+}
+
+.studio-tab-strip {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--studio-border);
+  padding-bottom: 12px;
+}
+
+.studio-subtab-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: var(--studio-radius-pill);
+  border: 1px solid var(--studio-border);
+  background: #ffffff;
+  color: var(--studio-text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.studio-subtab-btn.active {
+  background: var(--studio-primary);
+  border-color: var(--studio-primary);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.studio-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-pill);
+  padding: 6px 14px;
+}
+
+.studio-search-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+}
+
+.studio-category-pill-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.studio-category-pill {
+  padding: 4px 12px;
+  border-radius: var(--studio-radius-pill);
+  border: 1px solid var(--studio-border);
+  background: #ffffff;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--studio-text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.studio-category-pill.active {
+  background: var(--studio-primary);
+  color: #ffffff;
+  border-color: var(--studio-primary);
+}
+
+.studio-asset-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.studio-asset-item-card {
+  position: relative;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 8px 4px;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  background: #ffffff;
+  transition: all 0.15s;
+}
+
+.studio-asset-item-card.selected {
+  border-color: var(--studio-primary);
+  background: #fff9f8;
+}
+
+.studio-asset-item-thumb {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.studio-asset-item-name {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--studio-text-main);
+  line-height: 1.2;
+}
+
+.studio-asset-item-meta {
+  margin-top: 3px;
+  font-size: 9.5px;
+  line-height: 1.2;
+  color: var(--studio-text-light);
+}
+
+/* Selected Decoration Controls Panel */
+.studio-selected-deco-box {
+  background: #fdfaf6;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.studio-selected-deco-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.studio-deco-prop-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Stage 4: Review Accordions */
+.studio-accordion-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.studio-accordion-item {
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.studio-accordion-header {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  background: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--studio-text-main);
+}
+
+.studio-accordion-body {
+  padding: 12px 16px 16px;
+  border-top: 1px solid #f4efe6;
+  font-size: 12.5px;
+  color: var(--studio-text-muted);
+}
+
+/* 4. Sticky Bottom Action Bar */
+.studio-bottom-action-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  background: #ffffff;
+  border-top: 1px solid var(--studio-border);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 50;
+  box-shadow: 0 -4px 16px rgba(43, 24, 16, 0.05);
+  box-sizing: border-box;
+}
+
+.studio-action-bar-metrics {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.studio-metric-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--studio-text-muted);
+}
+
+.studio-metric-value {
+  font-weight: 700;
+  color: var(--studio-text-main);
+  font-size: 14px;
+}
+
+.studio-action-bar-btns {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.studio-btn-outline {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  border: 1px solid var(--studio-border);
+  border-radius: var(--studio-radius-md);
+  padding: 10px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--studio-text-main);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.studio-btn-outline:hover:not(:disabled) {
+  border-color: var(--studio-text-muted);
+  background: #faf8f5;
+}
+
+.studio-btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--studio-primary);
+  border: 1px solid var(--studio-primary);
+  border-radius: var(--studio-radius-md);
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(200, 85, 61, 0.25);
+  transition: all 0.15s;
+}
+
+.studio-btn-primary:hover:not(:disabled) {
+  background: var(--studio-primary-hover);
+  border-color: var(--studio-primary-hover);
+}
+
+.studio-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .studio-header-bar {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 68px;
+    padding: 10px 20px;
+  }
+  .studio-header-center {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .studio-header-actions {
+    margin-left: auto;
+  }
+  .studio-progress-nav {
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+  .studio-stepper-track {
+    min-width: max-content;
+  }
+  .studio-step-connector {
+    width: 36px;
+    min-width: 24px;
+  }
+  .studio-main-workspace {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    overflow-x: hidden;
+  }
+  .studio-canvas-card {
+    min-height: 480px;
+    max-height: 560px;
+  }
+  .studio-controls-card {
+    max-height: none;
+  }
+  .studio-bottom-action-bar {
+    height: auto;
+    min-height: 72px;
+    gap: 12px;
+    padding: 10px 20px;
+  }
+  .studio-action-bar-metrics,
+  .studio-action-bar-btns {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .studio-header-bar {
+    padding: 10px 12px;
+    min-height: 60px;
+    gap: 10px;
+  }
+  .studio-logo-group {
+    gap: 8px;
+  }
+  .studio-brand-title {
+    font-size: 18px;
+  }
+  .studio-brand-tag {
+    display: none;
+  }
+  .studio-header-center {
+    order: 2;
+    flex: 1 1 100%;
+    justify-content: stretch;
+  }
+  .studio-name-input-pill {
+    flex: 1;
+    min-width: 0;
+  }
+  .studio-name-input {
+    width: 100%;
+    min-width: 0;
+  }
+  .studio-save-badge {
+    flex-shrink: 0;
+  }
+  .studio-header-actions {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .studio-icon-btn,
+  .studio-btn-save-draft {
+    min-height: 44px;
+    padding: 9px 10px;
+    font-size: 12.5px;
+  }
+  .studio-progress-nav {
+    height: auto;
+    padding: 8px 12px;
+  }
+  .studio-stepper-track {
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 2px;
+  }
+  .studio-step-item {
+    padding: 6px 8px;
+    font-size: 12.5px;
+  }
+  .studio-main-workspace {
+    padding: 12px 10px 112px;
+    gap: 12px;
+  }
+  .studio-canvas-card {
+    min-height: 340px;
+    max-height: 440px;
+    border-radius: var(--studio-radius-md);
+  }
+  .studio-controls-card {
+    padding: 18px 14px;
+    gap: 16px;
+    border-radius: var(--studio-radius-md);
+    overflow-x: hidden;
+  }
+  .studio-step-title {
+    font-size: 23px;
+  }
+  .studio-shape-grid,
+  .studio-sponge-grid,
+  .studio-checkbox-grid,
+  .studio-asset-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .studio-recipe-tier-tabs,
+  .studio-tab-strip,
+  .studio-stage4-view-toggle {
+    overflow-x: auto;
+  }
+  .studio-recipe-tab-btn,
+  .studio-subtab-btn,
+  .studio-stage4-tab {
+    min-width: max-content;
+  }
+  .studio-deco-prop-row,
+  .studio-stability-footer,
+  .studio-selected-deco-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .studio-tier-actions {
+    margin-left: 0;
+  }
+  .studio-hud-bottom-center {
+    max-width: calc(100% - 24px);
+    overflow-x: auto;
+    left: 12px;
+    right: 12px;
+    transform: none;
+    justify-content: flex-start;
+  }
+  .studio-bottom-action-bar {
+    padding: 10px 12px;
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .studio-action-bar-metrics {
+    display: none;
+  }
+  .studio-action-bar-btns {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 8px;
+  }
+  .studio-btn-outline,
+  .studio-btn-primary {
+    min-height: 44px;
+    justify-content: center;
+    width: 100%;
+  }
+}
